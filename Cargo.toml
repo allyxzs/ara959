@@ -1,0 +1,18 @@
+[package]
+name = "ara959"
+version = "1.0.0"
+edition = "2021"
+description = "ARA 959 Cirurgia Robótica — simulação rotulada de precisão (escala, filtro de tremor, latência) sobre manequim de treino, sem rede e sem crates externas"
+license = "MIT"
+
+[lib]
+name = "ara959"
+path = "src/lib.rs"
+
+[[bin]]
+name = "ara959"
+path = "src/main.rs"
+
+[profile.release]
+opt-level = 3
+debug = false
